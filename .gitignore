@@ -1,6 +1,0 @@
-build/
-*.o
-*.obj
-.DS_Store
-__pycache__/
-*.pyc
